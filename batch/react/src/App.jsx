@@ -8,7 +8,7 @@ function App() {
 
   return (
     <>
-      <h1>RIYAS DEEN</h1>
+      <h1>solutions</h1>
     </>
   )
 }
